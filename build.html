@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story2Manga | Transform Your Stories</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .manga-panel {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .manga-panel:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.3);
+        }
+        .text-area {
+            min-height: 200px;
+            border: 2px dashed #cbd5e0;
+            transition: all 0.3s ease;
+        }
+        .text-area:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Hero Section -->
+    <div class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-down">Turn Your Stories Into Manga</h1>
+            <p class="text-xl mb-10 max-w-2xl mx-auto" data-aos="fade-down" data-aos-delay="100">
+                Simply write your story and our AI will transform it into beautiful manga panels automatically.
+            </p>
+            <button 
+                class="bg-white text-indigo-700 font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300 transform hover:scale-105"
+                data-aos="fade-up"
+                data-aos-delay="200"
+                onclick="document.getElementById('create-section').scrollIntoView({ behavior: 'smooth' })"
+            >
+                Create Now <i data-feather="arrow-right" class="inline ml-2"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- How It Works Section -->
+    <div class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16" data-aos="fade-up">How It Works</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Step 1 -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-indigo-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="edit-3" class="text-indigo-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Write Your Story</h3>
+                    <p class="text-gray-600">Compose your story in our editor or paste existing text. You can add details about characters and settings.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-indigo-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="cpu" class="text-indigo-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">AI Magic</h3>
+                    <p class="text-gray-600">Our advanced AI analyzes your story, creates characters, and generates manga-style panels automatically.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-indigo-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="image" class="text-indigo-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Download & Share</h3>
+                    <p class="text-gray-600">Download your manga as images or PDF. Share with friends or publish online!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Section -->
+    <div id="create-section" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-10" data-aos="fade-up">Create Your Manga</h2>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8" data-aos="fade-up" data-aos-delay="100">
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-medium mb-2">Story Title</label>
+                    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Enter your manga title">
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-medium mb-2">Your Story</label>
+                    <textarea 
+                        class="w-full px-4 py-3 text-area rounded-lg focus:outline-none" 
+                        placeholder="Write or paste your story here... Our AI will analyze it and create manga panels automatically."
+                    ></textarea>
+                </div>
+                
+                <div class="mb-8">
+                    <label class="block text-gray-700 font-medium mb-2">Manga Style</label>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <button class="border-2 border-gray-200 rounded-lg p-3 hover:border-indigo-500 transition">
+                            <img src="http://static.photos/manga/320x240/1" alt="Shonen" class="w-full h-24 object-cover rounded">
+                            <p class="mt-2 text-sm">Shonen</p>
+                        </button>
+                        <button class="border-2 border-gray-200 rounded-lg p-3 hover:border-indigo-500 transition">
+                            <img src="http://static.photos/manga/320x240/2" alt="Shojo" class="w-full h-24 object-cover rounded">
+                            <p class="mt-2 text-sm">Shojo</p>
+                        </button>
+                        <button class="border-2 border-gray-200 rounded-lg p-3 hover:border-indigo-500 transition">
+                            <img src="http://static.photos/manga/320x240/3" alt="Seinen" class="w-full h-24 object-cover rounded">
+                            <p class="mt-2 text-sm">Seinen</p>
+                        </button>
+                        <button class="border-2 border-gray-200 rounded-lg p-3 hover:border-indigo-500 transition">
+                            <img src="http://static.photos/manga/320x240/4" alt="Josei" class="w-full h-24 object-cover rounded">
+                            <p class="mt-2 text-sm">Josei</p>
+                        </button>
+                    </div>
+                </div>
+                
+                <button class="w-full gradient-bg text-white font-bold py-4 px-6 rounded-lg hover:opacity-90 transition flex items-center justify-center">
+                    <i data-feather="zap" class="mr-2"></i> Generate Manga
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sample Results -->
+    <div class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16" data-aos="fade-up">Sample Manga Results</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Sample 1 -->
+                <div class="manga-panel" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/manga/640x360/5" alt="Manga Sample 1" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">The Last Samurai</h3>
+                        <p class="text-gray-600 text-sm">Generated from a 500-word historical fiction story</p>
+                    </div>
+                </div>
+                
+                <!-- Sample 2 -->
+                <div class="manga-panel" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/manga/640x360/6" alt="Manga Sample 2" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">Cyberpunk Dreams</h3>
+                        <p class="text-gray-600 text-sm">Created from a futuristic sci-fi short story</p>
+                    </div>
+                </div>
+                
+                <!-- Sample 3 -->
+                <div class="manga-panel" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/manga/640x360/7" alt="Manga Sample 3" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">School Days</h3>
+                        <p class="text-gray-600 text-sm">Romantic comedy manga generated from personal diary</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6" data-aos="fade-down">Ready to Transform Your Story?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto" data-aos="fade-down" data-aos-delay="100">
+                Join thousands of creators who've turned their stories into beautiful manga.
+            </p>
+            <button 
+                class="bg-white text-indigo-700 font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300 transform hover:scale-105"
+                data-aos="fade-up"
+                data-aos-delay="200"
+                onclick="document.getElementById('create-section').scrollIntoView({ behavior: 'smooth' })"
+            >
+                Start Creating <i data-feather="arrow-right" class="inline ml-2"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Story2Manga</h3>
+                    <p class="text-gray-400">Transforming your stories into beautiful manga with AI technology.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Navigation</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Create</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Examples</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Terms</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Copyright</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 Story2Manga. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
